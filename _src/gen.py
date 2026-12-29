@@ -18,7 +18,6 @@ def _icon(path):
     return svg.replace('<svg ','<svg aria-hidden="true" focusable="false" fill="currentColor" ',1)
 # name, url, icon, group, kicker, description
 SOCIAL = [
- ('Instagram','https://www.instagram.com/iamsubhadeepaditya/','simple/instagram.svg','follow','@iamsubhadeepaditya','Photography, ChobiGhor and everyday Kolkata.'),
  ('X','https://x.com/AdityaSubhadeep','simple/x.svg','follow','@AdityaSubhadeep','Quick takes on health, law and technology.'),
  ('Threads','https://www.threads.com/@subhadeep.aditya','simple/threads.svg','follow','@subhadeep.aditya','Conversations and updates.'),
  ('Bluesky','https://bsky.app/profile/iamsubhadeepaditya.bsky.social','simple/bluesky.svg','follow','@iamsubhadeepaditya','Posts on research, law and AI.'),
