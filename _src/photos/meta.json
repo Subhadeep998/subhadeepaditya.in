@@ -1,1 +1,222 @@
-[{"slug": "the-courtyard", "title": "The courtyard", "cat": "Interiors", "cap": "Louvred galleries, a cast-iron pillar and a quiet bench — an old Kolkata house turned inward.", "w": 1350, "h": 1800, "tw": 540, "th": 720}, {"slug": "green-shutters-lane", "title": "Green shutters", "cat": "Streets", "cap": "A North Kolkata lane of green doors, iron balconies and morning adda on the rowak.", "w": 1350, "h": 1800, "tw": 540, "th": 720}, {"slug": "blue-white-kerbs", "title": "Blue and white", "cat": "Streets", "cap": "A side street of shutters, balconies and the city’s blue-and-white kerbs.", "w": 1350, "h": 1800, "tw": 540, "th": 720}, {"slug": "tram-238-monochrome", "title": "Tram 238", "cat": "Trams", "cap": "Route 5, Esplanade to Shyambazar — a tram that has outlived most of its timetable.", "w": 1350, "h": 1800, "tw": 540, "th": 720}, {"slug": "inside-the-tram", "title": "Please move inside the car", "cat": "Trams", "cap": "Evening passengers under the old cage fan of tram 238.", "w": 1350, "h": 1800, "tw": 540, "th": 720}, {"slug": "tram-250", "title": "Tram 250", "cat": "Trams", "cap": "Blue, white and yellow under the market lights — Esplanade to Shyambazar.", "w": 1350, "h": 1800, "tw": 540, "th": 720}, {"slug": "red-stairs", "title": "The red stairs", "cat": "Interiors", "cap": "Red oxide steps and a cast-iron railing climbing to a café above.", "w": 1350, "h": 1800, "tw": 540, "th": 720}, {"slug": "checkered-corridor", "title": "Checkerboard corridor", "cat": "Interiors", "cap": "A hand fan, a letterbox and lanterns leading down a black-and-white hall.", "w": 1350, "h": 1800, "tw": 540, "th": 720}, {"slug": "open-doors", "title": "Open doors", "cat": "Interiors", "cap": "French doors opening to a red-floored balcony and the trees outside.", "w": 1012, "h": 1800, "tw": 405, "th": 720}, {"slug": "his-masters-voice", "title": "His Master’s Voice", "cat": "Objects", "cap": "A gramophone, a typewriter and a rotary telephone — Kolkata’s memory on a shelf.", "w": 1350, "h": 1800, "tw": 540, "th": 720}, {"slug": "ekkhani-chithi-dio", "title": "Ekkhani chithi dio", "cat": "Objects", "cap": "“Send me a letter” — a hand-painted letterbox with a red pillar post.", "w": 960, "h": 1280, "tw": 540, "th": 720}, {"slug": "telebhaja-counter", "title": "The telebhaja counter", "cat": "Street life", "cap": "A winter evening at an old North Kolkata snack shop.", "w": 1350, "h": 1800, "tw": 540, "th": 720}, {"slug": "ma-kali", "title": "Ma", "cat": "Devotion", "cap": "Ma Kali, garlanded in marigold and jasmine, in a neighbourhood shrine.", "w": 1350, "h": 1800, "tw": 540, "th": 720}, {"slug": "fair-from-above", "title": "The fair from above", "cat": "Skyline", "cap": "A city fair spread out beside the metro viaduct.", "w": 1350, "h": 1800, "tw": 540, "th": 720}, {"slug": "birds-over-the-city", "title": "Birds over the city", "cat": "Skyline", "cap": "A flight of birds crossing a grey winter sky, towers rising out of the haze.", "w": 1800, "h": 667, "tw": 720, "th": 267}]
+[
+ {
+  "slug": "green-shutters-lane",
+  "title": "Green shutters",
+  "cat": "Streets",
+  "cap": "A North Kolkata lane of green doors, iron balconies and morning adda on the rowak.",
+  "w": 1350,
+  "h": 1800,
+  "tw": 540,
+  "th": 720
+ },
+ {
+  "slug": "blue-white-kerbs",
+  "title": "Blue and white",
+  "cat": "Streets",
+  "cap": "A side street of shutters, balconies and the city’s blue-and-white kerbs.",
+  "w": 1350,
+  "h": 1800,
+  "tw": 540,
+  "th": 720
+ },
+ {
+  "slug": "autos-and-old-balconies",
+  "title": "Autos and old balconies",
+  "cat": "Streets",
+  "cap": "Green-and-yellow autos queue beneath cast-iron balconies and hand-painted signs.",
+  "w": 1350,
+  "h": 1800,
+  "tw": 540,
+  "th": 720
+ },
+ {
+  "slug": "red-clock-tower-at-dusk",
+  "title": "Red clock tower at dusk",
+  "cat": "Streets",
+  "cap": "A Victorian clock tower lit red and white against the last of the evening sky.",
+  "w": 1647,
+  "h": 1800,
+  "tw": 659,
+  "th": 720
+ },
+ {
+  "slug": "tram-238-monochrome",
+  "title": "Tram 238",
+  "cat": "Trams",
+  "cap": "Route 5, Esplanade to Shyambazar — a tram that has outlived most of its timetable.",
+  "w": 1350,
+  "h": 1800,
+  "tw": 540,
+  "th": 720
+ },
+ {
+  "slug": "inside-the-tram",
+  "title": "Please move inside the car",
+  "cat": "Trams",
+  "cap": "Evening passengers under the old cage fan of tram 238.",
+  "w": 1350,
+  "h": 1800,
+  "tw": 540,
+  "th": 720
+ },
+ {
+  "slug": "tram-250",
+  "title": "Tram 250",
+  "cat": "Trams",
+  "cap": "Blue, white and yellow under the market lights — Esplanade to Shyambazar.",
+  "w": 1350,
+  "h": 1800,
+  "tw": 540,
+  "th": 720
+ },
+ {
+  "slug": "the-courtyard",
+  "title": "The courtyard",
+  "cat": "Interiors",
+  "cap": "Louvred galleries, a cast-iron pillar and a quiet bench — an old Kolkata house turned inward.",
+  "w": 1350,
+  "h": 1800,
+  "tw": 540,
+  "th": 720
+ },
+ {
+  "slug": "red-stairs",
+  "title": "The red stairs",
+  "cat": "Interiors",
+  "cap": "Red oxide steps and a cast-iron railing climbing to a café above.",
+  "w": 1350,
+  "h": 1800,
+  "tw": 540,
+  "th": 720
+ },
+ {
+  "slug": "checkered-corridor",
+  "title": "Checkerboard corridor",
+  "cat": "Interiors",
+  "cap": "A hand fan, a letterbox and lanterns leading down a black-and-white hall.",
+  "w": 1350,
+  "h": 1800,
+  "tw": 540,
+  "th": 720
+ },
+ {
+  "slug": "open-doors",
+  "title": "Open doors",
+  "cat": "Interiors",
+  "cap": "French doors opening to a red-floored balcony and the trees outside.",
+  "w": 1012,
+  "h": 1800,
+  "tw": 405,
+  "th": 720
+ },
+ {
+  "slug": "the-old-dining-room",
+  "title": "The old dining room",
+  "cat": "Interiors",
+  "cap": "Timber beams, arched windows and copper lamps in one of the city’s old-world dining rooms.",
+  "w": 1350,
+  "h": 1800,
+  "tw": 540,
+  "th": 720
+ },
+ {
+  "slug": "three-floors-of-books",
+  "title": "Three floors of books",
+  "cat": "Interiors",
+  "cap": "Shelves climb three storeys in a bookshop where a wall of letters frames the view.",
+  "w": 1800,
+  "h": 1350,
+  "tw": 720,
+  "th": 540
+ },
+ {
+  "slug": "his-masters-voice",
+  "title": "His Master’s Voice",
+  "cat": "Objects",
+  "cap": "A gramophone, a typewriter and a rotary telephone — Kolkata’s memory on a shelf.",
+  "w": 1350,
+  "h": 1800,
+  "tw": 540,
+  "th": 720
+ },
+ {
+  "slug": "ekkhani-chithi-dio",
+  "title": "Ekkhani chithi dio",
+  "cat": "Objects",
+  "cap": "“Send me a letter” — a hand-painted letterbox with a red pillar post.",
+  "w": 960,
+  "h": 1280,
+  "tw": 540,
+  "th": 720
+ },
+ {
+  "slug": "telebhaja-counter",
+  "title": "The telebhaja counter",
+  "cat": "Street life",
+  "cap": "A winter evening at an old North Kolkata snack shop.",
+  "w": 1350,
+  "h": 1800,
+  "tw": 540,
+  "th": 720
+ },
+ {
+  "slug": "clay-lamps-for-sale",
+  "title": "Clay lamps for sale",
+  "cat": "Street life",
+  "cap": "Mountains of terracotta diyas on a pavement stall, waiting for the festival of lights.",
+  "w": 1350,
+  "h": 1800,
+  "tw": 540,
+  "th": 720
+ },
+ {
+  "slug": "ma-kali",
+  "title": "Ma",
+  "cat": "Devotion",
+  "cap": "Ma Kali, garlanded in marigold and jasmine, in a neighbourhood shrine.",
+  "w": 1350,
+  "h": 1800,
+  "tw": 540,
+  "th": 720
+ },
+ {
+  "slug": "temple-gateway-at-night",
+  "title": "Temple gateway at night",
+  "cat": "Devotion",
+  "cap": "Looking up through a carved marble gateway, its tower crowded with sculpted figures.",
+  "w": 1350,
+  "h": 1800,
+  "tw": 540,
+  "th": 720
+ },
+ {
+  "slug": "fair-from-above",
+  "title": "The fair from above",
+  "cat": "Skyline",
+  "cap": "A city fair spread out beside the metro viaduct.",
+  "w": 1350,
+  "h": 1800,
+  "tw": 540,
+  "th": 720
+ },
+ {
+  "slug": "birds-over-the-city",
+  "title": "Birds over the city",
+  "cat": "Skyline",
+  "cap": "A flight of birds crossing a grey winter sky, towers rising out of the haze.",
+  "w": 1800,
+  "h": 667,
+  "tw": 720,
+  "th": 267
+ },
+ {
+  "slug": "moonrise-over-the-rooftops",
+  "title": "Moonrise over the rooftops",
+  "cat": "Skyline",
+  "cap": "Blue hour over a sea of Kolkata rooftops, the moon already up before the city lights.",
+  "w": 1800,
+  "h": 1013,
+  "tw": 720,
+  "th": 405
+ }
+]
