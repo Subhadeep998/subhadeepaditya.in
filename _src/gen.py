@@ -278,6 +278,9 @@ def stats():
 
 # ---------------- ESSAYS ----------------
 ESSAY_META = [
+    ('The Constitution of India, Part I:', 'constitution-preamble', 'Constitutional law'),
+    ('The Constitution of India, Part II:', 'constitution-three-organs', 'Constitutional law'),
+    ('The Constitution of India, Part III:', 'constitution-landmark-judgments', 'Constitutional law'),
     ('The Ayodhya Verdict (2019)', 'ayodhya-verdict', 'Constitutional law'),
     ('Decriminalisation of Adultery', 'decriminalisation-of-adultery', 'Constitutional law'),
     ('Recognition of Digital Privacy in India', 'digital-privacy-india', 'Privacy & technology'),
@@ -285,7 +288,9 @@ ESSAY_META = [
     ('Justice Beyond Judgments', 'ipr-justice-beyond-judgments', 'Intellectual property'),
     ('The Sanctity of the Robes', 'legal-advertising-india', 'Legal profession'),
 ]
-H2S = {'The Statutory Framework: Rule 36', 'The Jurisprudential Rationale: Why the Embargo?', 'The 2008 Amendment: A Cautious Relaxation', 'Penalties for Contravention'}
+H2S = {'The Text of the Preamble', 'Where the Preamble Comes From', 'Reading the Preamble Word by Word', 'Is the Preamble Part of the Constitution?', 'Can the Preamble Be Amended?', 'Why the Preamble Still Matters', 'Separation of Powers, the Indian Way', 'The Legislature', 'The Executive', 'The Judiciary', 'Checks and Balances in Practice', 'When the Organs Collide', 'An Equilibrium, Not a Wall', 'The Long Argument Over Amending Power', 'Ten Judgments, in Order', 'The Threads That Connect Them', 'The Statutory Framework: Rule 36', 'The Jurisprudential Rationale: Why the Embargo?', 'The 2008 Amendment: A Cautious Relaxation', 'Penalties for Contravention'}
+import sys as _sys; _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from figs import FIGS
 def load_essays():
     raw = [l.strip() for l in open('/home/claude/site2/essays.txt', encoding='utf-8').read().split('\n')]
     lines = [l for l in raw if l]
@@ -303,6 +308,8 @@ def load_essays():
         blocks = []; j = 0
         while j < len(body):
             l = body[j]
+            if l.startswith('[[fig:') and l.endswith(']]'):
+                blocks.append(('fig', l[6:-2])); j += 1; continue
             if l in H2S:
                 blocks.append(('h2', l)); j += 1; continue
             if l.endswith(':') and j + 1 < len(body):
@@ -313,14 +320,14 @@ def load_essays():
             if l.endswith('Joshi v. Union of India'):
                 l += '.'
             blocks.append(('p', l)); j += 1
-        words = sum(len((b[1] if isinstance(b[1], str) else ' '.join(b[1])).split()) for b in blocks)
+        words = sum(len((b[1] if isinstance(b[1], str) else ' '.join(b[1])).split()) for b in blocks if b[0] != 'fig')
         first = next(b[1] for b in blocks if b[0] == 'p')
         ex = ' '.join(first.split()[:34]).rstrip(',.;:') + '…'
         prefix, slug, cat = ESSAY_META[k]
         essays.append(dict(title=title, slug=slug, cat=cat, blocks=blocks, mins=max(1, round(words / 200)), excerpt=ex))
     return essays
 ESSAYS = load_essays()
-assert len(ESSAYS) == 6, [x['title'] for x in ESSAYS]
+assert len(ESSAYS) == 9, [x['title'] for x in ESSAYS]
 
 def inline(t):
     t = e(t)
@@ -332,7 +339,8 @@ def inline(t):
 def render_blocks(blocks):
     out = []
     for kind, v in blocks:
-        if kind == 'h2': out.append(f'<h2>{e(v)}</h2>')
+        if kind == 'fig': out.append(FIGS[v]())
+        elif kind == 'h2': out.append(f'<h2>{e(v)}</h2>')
         elif kind == 'ul': out.append('<ul>' + ''.join(f'<li>{inline(x)}</li>' for x in v) + '</ul>')
         else: out.append(f'<p>{inline(v)}</p>')
     return '\n'.join(out)
